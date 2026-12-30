@@ -1,0 +1,13 @@
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #292824;
+  background: #f7f5f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
